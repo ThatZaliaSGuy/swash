@@ -5,6 +5,8 @@
   "type": "module",
   "description": "Swash: a real-time ocean, surf and sand simulation in the browser (three.js, WebGPU)",
   "license": "MIT",
+  "homepage": "https://thatzaliasguy.github.io/swash/",
+  "repository": { "type": "git", "url": "git+https://github.com/ThatZaliaSGuy/swash.git" },
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
